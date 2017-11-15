@@ -171,6 +171,18 @@ In order to get the value of an element, you write `lattice_get(&lattice, i, j)`
 
 This can be embellished with a `lattice_get_wrap` function that applies the periodic boundary conditions before calling `lattice_get`.
 
+Another word of warning:
+
+The stack space is limited, therefore you will get a segmentation fault with large static arrays. So the following will likely *not* work:
+
+```cpp
+#define LEN 128
+
+int lattice[LEN][LEN];
+```
+
+Therefore one should rather use `malloc`, even though this comes with a lot of additional trouble in C.
+
 # Python
 
 Use a NumPy array, these are easier to work with than nested `list` instances.
