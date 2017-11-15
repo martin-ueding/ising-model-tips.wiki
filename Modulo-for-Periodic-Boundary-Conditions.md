@@ -61,3 +61,12 @@ But when we shift by -1 before the modulo and +1 afterwards, it works out:
 ```
 
 This function will make wrapping around much easier.
+
+# Python
+
+Python is a 0-indexed language but the modulo operation always returns a positive number. So when you do the following, you will get `7`:
+
+```python
+L = 8
+-1 % L
+```
