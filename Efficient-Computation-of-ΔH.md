@@ -33,4 +33,4 @@ When we flip the spin, the sign of the center spin changes. Therefore the change
     E_new = - E_old
     ΔH = E_new - E_old = - 2 E .
 
-This way you can compute ΔH by just looking a five elements in your lattice.
+This way you can compute ΔH by just looking a five elements in your lattice. Also you don't have to make a copy of the lattice, you can just check whether the spin flip will be accepted before actually doing it.
