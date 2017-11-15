@@ -28,11 +28,11 @@ for (i in 1:100) {
 
     if (i %% 3 == 0) {
         cat("Fizz")
-        printed = TRUE
+        printed <- TRUE
     }
     if (i %% 5 == 0) {
         cat("Buzz")
-        printed = TRUE
+        printed <- TRUE
     }
 
     if (!printed) {
