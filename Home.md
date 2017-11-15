@@ -1,1 +1,1 @@
-Welcome to the ising-model-tips wiki!
+This is a collection of concrete programming tips for your Ising Model simulation and analysis code. See the various items on the “Pages” block on the left.
